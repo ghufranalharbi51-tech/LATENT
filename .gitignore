@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+public/data/cmapss/
+.dev.vars
+.dev.vars.*
+.wrangler/
+__pycache__/
+tsconfig.tsbuildinfo
+.venv/
+
+.vercel/

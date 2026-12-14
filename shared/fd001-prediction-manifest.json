@@ -1,0 +1,9 @@
+{
+  "archiveSha256": "dfcc352091c7f5939a942127b1c1494968bb3f666761cacd4cdf5b68245b65bd",
+  "modelVersion": "553a070e2a258ad0cfea39a9c159b07dccb05eacea51cdb5b94ae330c563463c",
+  "timestamp": "2026-11-21T18:22:22+00:00",
+  "splits": {
+    "train": "82427f4dea408805aaee2c0d547c76b3aacaf849c51d4d93a82e1d0e147ee80a",
+    "test": "8f4f33108f588cab8286e4f1c1a366fd9408fa758d3d98ba873c54890a4753a4"
+  }
+}

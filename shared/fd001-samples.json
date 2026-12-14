@@ -1,0 +1,83 @@
+[
+  {
+    "id": "FD001-test-1-31",
+    "input": {
+      "datasetId": "nasa-cmapss",
+      "archiveSha256": "dfcc352091c7f5939a942127b1c1494968bb3f666761cacd4cdf5b68245b65bd",
+      "subset": "FD001",
+      "split": "test",
+      "unitId": 1,
+      "cycle": 31
+    },
+    "model": {
+      "name": "LATENT GAT + GRU RUL",
+      "version": "553a070e2a258ad0cfea39a9c159b07dccb05eacea51cdb5b94ae330c563463c"
+    },
+    "rul": 120.530716,
+    "readings": {
+      "s_2": 642.58,
+      "s_3": 1581.22,
+      "s_4": 1398.91,
+      "s_7": 554.42,
+      "s_8": 2388.08,
+      "s_9": 9056.4,
+      "s_11": 47.23,
+      "s_12": 521.79,
+      "s_14": 8130.11
+    }
+  },
+  {
+    "id": "FD001-test-2-49",
+    "input": {
+      "datasetId": "nasa-cmapss",
+      "archiveSha256": "dfcc352091c7f5939a942127b1c1494968bb3f666761cacd4cdf5b68245b65bd",
+      "subset": "FD001",
+      "split": "test",
+      "unitId": 2,
+      "cycle": 49
+    },
+    "model": {
+      "name": "LATENT GAT + GRU RUL",
+      "version": "553a070e2a258ad0cfea39a9c159b07dccb05eacea51cdb5b94ae330c563463c"
+    },
+    "rul": 124.602165,
+    "readings": {
+      "s_2": 642.55,
+      "s_3": 1586.59,
+      "s_4": 1410.83,
+      "s_7": 553.52,
+      "s_8": 2388.1,
+      "s_9": 9044.77,
+      "s_11": 47.67,
+      "s_12": 521.74,
+      "s_14": 8126.9
+    }
+  },
+  {
+    "id": "FD001-test-3-126",
+    "input": {
+      "datasetId": "nasa-cmapss",
+      "archiveSha256": "dfcc352091c7f5939a942127b1c1494968bb3f666761cacd4cdf5b68245b65bd",
+      "subset": "FD001",
+      "split": "test",
+      "unitId": 3,
+      "cycle": 126
+    },
+    "model": {
+      "name": "LATENT GAT + GRU RUL",
+      "version": "553a070e2a258ad0cfea39a9c159b07dccb05eacea51cdb5b94ae330c563463c"
+    },
+    "rul": 53.481445,
+    "readings": {
+      "s_2": 642.88,
+      "s_3": 1589.75,
+      "s_4": 1418.89,
+      "s_7": 552.59,
+      "s_8": 2388.16,
+      "s_9": 9049.26,
+      "s_11": 47.88,
+      "s_12": 520.83,
+      "s_14": 8131.46
+    }
+  }
+]

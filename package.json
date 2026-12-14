@@ -1,0 +1,37 @@
+{
+  "name": "hcu-latent",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data:prepare:fd001 && tsc -b && vite build && node scripts/verify-fd001.mjs dist",
+    "preview": "vite preview",
+    "data:import": "node scripts/import-cmapss.mjs",
+    "test:data": "node --test tests/cmapss.test.mjs",
+    "test:workflow": "node --test tests/workflow.test.mjs",
+    "test:browser": "node tests/chromium-workflows.mjs",
+    "test:ai": "node --test tests/decision.test.mjs tests/predictions.test.mjs",
+    "data:prepare:fd001": "node scripts/prepare-fd001.mjs",
+    "test:database": "node --test tests/database.test.mjs",
+    "test:vercel": "node --test tests/vercel-api.test.mjs"
+  },
+  "dependencies": {
+    "country-flag-icons": "1.6.4",
+    "libphonenumber-js": "1.12.40",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

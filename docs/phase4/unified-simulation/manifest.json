@@ -1,0 +1,104 @@
+{
+  "status": "disposable-verified-hosted-pending",
+  "sourceDataset": "latent_synthetic_v1",
+  "targetDataset": "phase4_development",
+  "sourceDigest": "bb14fc6ae62442042d848e72424c9f7ebb8ab01e640371231cb46e228896a074",
+  "mapping": [
+    {
+      "engineId": "ENG-001",
+      "sourceAlertId": "ALT-001",
+      "simulationAlertId": "LIFE-TEST-ALT-001",
+      "category": "thermal",
+      "priority": "high",
+      "observationCount": 3
+    },
+    {
+      "engineId": "ENG-001",
+      "sourceAlertId": "ALT-042",
+      "simulationAlertId": "LIFE-TEST-ALT-042",
+      "category": "thermal",
+      "priority": "medium",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-001",
+      "sourceAlertId": "ALT-048",
+      "simulationAlertId": "LIFE-TEST-ALT-048",
+      "category": "pressure",
+      "priority": "high",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-002",
+      "sourceAlertId": "ALT-041",
+      "simulationAlertId": "LIFE-TEST-ALT-041",
+      "category": "performance",
+      "priority": "medium",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-002",
+      "sourceAlertId": "ALT-047",
+      "simulationAlertId": "LIFE-TEST-ALT-047",
+      "category": "vibration",
+      "priority": "medium",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-003",
+      "sourceAlertId": "ALT-040",
+      "simulationAlertId": "LIFE-TEST-ALT-040",
+      "category": "pressure",
+      "priority": "high",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-003",
+      "sourceAlertId": "ALT-046",
+      "simulationAlertId": "LIFE-TEST-ALT-046",
+      "category": "thermal",
+      "priority": "medium",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-004",
+      "sourceAlertId": "ALT-039",
+      "simulationAlertId": "LIFE-TEST-ALT-039",
+      "category": "vibration",
+      "priority": "medium",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-004",
+      "sourceAlertId": "ALT-045",
+      "simulationAlertId": "LIFE-TEST-ALT-045",
+      "category": "performance",
+      "priority": "medium",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-005",
+      "sourceAlertId": "ALT-044",
+      "simulationAlertId": "LIFE-TEST-ALT-044",
+      "category": "pressure",
+      "priority": "high",
+      "observationCount": 1
+    },
+    {
+      "engineId": "ENG-006",
+      "sourceAlertId": "ALT-043",
+      "simulationAlertId": "LIFE-TEST-ALT-043",
+      "category": "vibration",
+      "priority": "medium",
+      "observationCount": 1
+    }
+  ],
+  "rules": {
+    "sourceImmutable": true,
+    "copyMeasurementsToOperationalTables": false,
+    "newCasesInitiallyOpen": true,
+    "retainHistoricalCompletions": true,
+    "registeredAircraft": false,
+    "explicitAuthorization": true
+  }
+}

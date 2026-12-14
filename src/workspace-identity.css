@@ -1,0 +1,31 @@
+.workspace-identity {
+  margin: 0;
+  padding-inline: 0.7rem;
+  color: var(--text-secondary, #a7bbc9);
+  font-size: 0.82rem;
+  overflow-wrap: anywhere;
+}
+
+.workspace-identity-context {
+  margin: 0 0 1rem;
+  color: var(--text-secondary, #a7bbc9);
+  font-size: 0.88rem;
+}
+
+.identity-verification {
+  padding-inline: 1.25rem;
+  text-align: center;
+}
+
+.identity-verification h1 {
+  margin: 0;
+  color: var(--text, #eef5fa);
+  font-size: clamp(1.35rem, 4vw, 1.9rem);
+}
+
+.identity-verification-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}

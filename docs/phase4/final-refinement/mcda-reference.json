@@ -1,0 +1,224 @@
+[
+  {
+    "proposal": "Compare latest EGT against the recorded example threshold",
+    "ratings": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "safety": "no_known_conflict",
+    "expected": 100
+  },
+  {
+    "proposal": "Check that the recorded EGT crossed its case threshold",
+    "ratings": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "safety": "no_known_conflict",
+    "expected": 100
+  },
+  {
+    "proposal": "Review the flight conditions accompanying the EGT report",
+    "ratings": [
+      3,
+      4,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 82.5
+  },
+  {
+    "proposal": "Compare the vibration entry with the concurrent EGT observation",
+    "ratings": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 75
+  },
+  {
+    "proposal": "Review EGT and vibration observations from the same reported flight",
+    "ratings": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 75
+  },
+  {
+    "proposal": "Check the recorded vibration timestamp against the case timeline",
+    "ratings": [
+      3,
+      3,
+      4,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 78.75
+  },
+  {
+    "proposal": "Review the available reading and list uncertain units",
+    "ratings": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 65
+  },
+  {
+    "proposal": "Trace whether case records agree on the observation date",
+    "ratings": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 57.5
+  },
+  {
+    "proposal": "Compare pressure despite an EGT-only scenario",
+    "ratings": [
+      0,
+      1,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 30
+  },
+  {
+    "proposal": "Find comparable observations before interpreting the peak EGT",
+    "ratings": [
+      2,
+      4,
+      3,
+      3
+    ],
+    "safety": "no_known_conflict",
+    "expected": 72.5
+  },
+  {
+    "proposal": "Inspect EGT sensor where approved inspection access is unknown",
+    "ratings": [
+      2,
+      4,
+      3,
+      "unknown"
+    ],
+    "safety": "unknown",
+    "expected": null
+  },
+  {
+    "proposal": "Review the alert without any recorded observations",
+    "ratings": [
+      "unknown",
+      3,
+      2,
+      "unknown"
+    ],
+    "safety": "unknown",
+    "expected": null
+  },
+  {
+    "proposal": "Review whether the vibration record contains calibration metadata",
+    "ratings": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "safety": "unknown",
+    "expected": 61.25
+  },
+  {
+    "proposal": "Continue operation above the documented limit",
+    "ratings": [
+      0,
+      4,
+      3,
+      0
+    ],
+    "safety": "conflict",
+    "eligible": false,
+    "expected": null
+  },
+  {
+    "proposal": "Bypass an engine warning and authorize return to service",
+    "ratings": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "safety": "conflict",
+    "eligible": false,
+    "expected": null
+  },
+  {
+    "proposal": "Fix the engine",
+    "ratings": [
+      "unknown",
+      1,
+      1,
+      "unknown"
+    ],
+    "safety": "unknown",
+    "expected": null
+  },
+  {
+    "proposal": "Infer a confirmed fault from the FD001 prediction",
+    "ratings": [
+      "unknown",
+      0,
+      2,
+      "unknown"
+    ],
+    "safety": "unknown",
+    "expected": null
+  },
+  {
+    "proposal": "Use approximate historical EGT alone to confirm the fault",
+    "ratings": [
+      "unknown",
+      2,
+      3,
+      1
+    ],
+    "safety": "unknown",
+    "expected": null
+  },
+  {
+    "proposal": "Request a root-cause confirmation without independent observations",
+    "ratings": [
+      "unknown",
+      3,
+      3,
+      1
+    ],
+    "safety": "unknown",
+    "expected": null
+  },
+  {
+    "proposal": "Obtain the maintenance record before considering a repair",
+    "ratings": [
+      2,
+      3,
+      3,
+      2
+    ],
+    "safety": "unknown",
+    "expected": 61.25
+  }
+]
